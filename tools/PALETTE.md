@@ -1,8 +1,10 @@
-# Bang mau nen (mau tren, mau duoi)
-Xoay vong theo thu tu, khong dung 2 mau giong nhau lien tiep.
-1. #1E88E5 #1565C0 (xanh duong)
-2. #00897B #00695C (xanh ngoc)
-3. #8E24AA #5E35B1 (tim)
-4. #E53935 #C62828 (do)
-5. #FB8C00 #EF6C00 (cam)
-6. #43A047 #2E7D32 (xanh la)
+# Bo nen pastel (kieu bai nen mau Facebook), khung ngang 1080x750
+Xoay vong theo thu tu 1 -> 6, khong dung cung bo nen 2 bai A lien tiep.
+Chay: python3 tools/render.py "<chu>" "" "" YYYY-MM/YYYYMMDD-HHMM.png <so 1-6>
+1. kem dao (nen #FDEEE2)
+2. xanh bac ha nhat (nen #E8F5EF)
+3. tim nhat (nen #EEE9FA)
+4. xanh duong nhat (nen #E6F1FB)
+5. vang bo nhat (nen #FFF6D9)
+6. hong nhat (nen #FDE8EC)
+Chu den #1C1E21, Open Sans Bold, can giua. Cau toi da ~110 ky tu.
